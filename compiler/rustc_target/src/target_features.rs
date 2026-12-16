@@ -194,6 +194,7 @@ static ARM_FEATURES: &[(&str, Stability, ImpliedFeatures)] = &[
     ("mve.fp", Unstable(sym::arm_target_feature), &["mve"]),
     ("neon", Unstable(sym::arm_target_feature), &["vfp3"]),
     ("rclass", Unstable(sym::arm_target_feature), &[]),
+    ("rdm", Unstable(sym::arm_target_feature), &["neon"]),
     ("sha2", Unstable(sym::arm_target_feature), &["neon"]),
     // This can be *disabled* on non-`hf` targets to enable the use
     // of hardfloats while keeping the softfloat ABI.
